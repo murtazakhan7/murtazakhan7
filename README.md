@@ -2,17 +2,17 @@
 
 Associate Software Engineer at Crowdception Inc., working on real-time speech translation for smart glasses (XRCare). B.S. Computer Science from GIKI.
 
-**Research interests:** uncertainty estimation for speech and multimodal systems, on-device AI for wearables, and reliable machine learning for healthcare.
+**Research interests:** uncertainty estimation and calibration for speech, vision, and multimodal systems; reliable and trustworthy machine learning, with healthcare as a main application; and real-time AI on wearable devices.
 
 ### Featured projects
 
 | Project | What it is |
 | --- | --- |
 | [HealthAtlas](https://github.com/rafay-imran8/medical-prescription-digitization) | Final year project (team of 4): pipeline that digitizes handwritten prescriptions with YOLO11, TrOCR, Flan-T5 XL and RxNorm |
-| [TalimBot](https://github.com/murtazakhan7/TalimBot) | Voice-first AI interview coach built with LangGraph; shortlisted at the Alibaba Cloud AI Hackathon Pakistan 2026 |
-| [Research-Paper-Assistant](https://github.com/murtazakhan7/Research-Paper-Assistant) | RAG and transformer models for search and cited answers over 117,000 ML-ArXiv papers |
-| [SignSpeak](https://github.com/murtazakhan7/SignSpeak-Real-Time-Sign-Language-to-Speech) | Real-time sign language to speech, 97.8% accuracy across 36 gesture classes |
-| [MPI + OpenMP ML pipeline](https://github.com/rafay-imran8/Machine-Learning-in-Parallel) | C++ pipeline that trains and evaluates several models in parallel (course project, team of 3) |
+| [TalimBot](https://github.com/murtazakhan7/TalimBot) | Voice-based AI interview coach built on a LangGraph state machine; shortlisted at the Alibaba Cloud AI Hackathon Pakistan 2026 |
+| [Research-Paper-Assistant](https://github.com/murtazakhan7/Research-Paper-Assistant) | Question answering over research papers with dense (FAISS) and keyword (BM25) retrieval, cross-encoder re-ranking and cited sources (Generative AI semester project, team) |
+| [SignSpeak](https://github.com/murtazakhan7/SignSpeak-Real-Time-Sign-Language-to-Speech) | Real-time sign language to speech with MediaPipe and EfficientNetB3 (36 signs), 97.8% validation accuracy |
+| [MPI + OpenMP ML pipeline](https://github.com/rafay-imran8/Machine-Learning-in-Parallel) | C++ pipeline that assigns models to separate MPI ranks with OpenMP threads within each (course project, team of 3) |
 | [Hybrid-Data-Engineering-Pipeline](https://github.com/murtazakhan7/Hybrid-Data-Engineering-Pipeline) | Kafka and Spark Structured Streaming data pipeline |
 | [CartIQ](https://github.com/murtazakhan7/CartIQ) | Full-stack e-commerce platform with Django REST and React |
 
@@ -23,6 +23,7 @@ Associate Software Engineer at Crowdception Inc., working on real-time speech tr
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
@@ -38,7 +39,8 @@ Associate Software Engineer at Crowdception Inc., working on real-time speech tr
 **LLMs and agents**
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat)
+![BM25](https://img.shields.io/badge/BM25-555555?style=flat)
 ![RAG](https://img.shields.io/badge/RAG-555555?style=flat)
 
 **Backend**
@@ -59,4 +61,4 @@ Associate Software Engineer at Crowdception Inc., working on real-time speech tr
 
 ### Links
 
-[Portfolio](https://murtazakhan7.github.io/Portfolio/) | [LinkedIn](https://linkedin.com/in/muhammad-murtaza-6444792a9) | [Email](mailto:murtazamuhammad508@gmail.com)
+[Portfolio](https://murtazakhan7.github.io/Portfolio/) | [LinkedIn](https://linkedin.com/in/muhammad-murtaza-6444792a9)
