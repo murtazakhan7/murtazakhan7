@@ -1,17 +1,17 @@
 ## Hi, I'm Muhammad Murtaza
 
-Associate Software Engineer at Crowdception Inc., working on real-time speech translation for smart glasses (XRCare). B.S. Computer Science from GIKI.
+Associate Software Engineer at Crowdception Inc., sole engineer on a live speech translation app for smart glasses. I also work on XRCare, a smart-glasses platform for nurse training. B.S. Computer Science from GIKI.
 
-**Research interests:** uncertainty estimation and calibration for speech, vision, and multimodal systems; reliable and trustworthy machine learning, with healthcare as a main application; and real-time AI on wearable devices.
+**Research interests:** uncertainty quantification and calibration for speech, vision, and multimodal systems; reliable and trustworthy machine learning, with healthcare as a main application; and real-time AI on wearable devices.
 
 ### Featured projects
 
 | Project | What it is |
 | --- | --- |
-| [HealthAtlas](https://github.com/rafay-imran8/medical-prescription-digitization) | Final year project (team of 4): pipeline that digitizes handwritten prescriptions with YOLO11, TrOCR, Flan-T5 XL and RxNorm |
-| [TalimBot](https://github.com/murtazakhan7/TalimBot) | Voice-based AI interview coach built on a LangGraph state machine; shortlisted at the Alibaba Cloud AI Hackathon Pakistan 2026 |
+| [HealthAtlas](https://github.com/rafay-imran8/medical-prescription-digitization) | Final year project (team lead, team of 4): pipeline that digitizes handwritten prescriptions with YOLO11, TrOCR, Flan-T5 XL and RxNorm, plus a dictionary of over 200 local drug names |
+| [TalimBot](https://github.com/murtazakhan7/TalimBot) | Solo project: voice-based AI interview coach built on a LangGraph state machine; shortlisted at the Alibaba Cloud AI Hackathon Pakistan 2026 |
 | [Research-Paper-Assistant](https://github.com/murtazakhan7/Research-Paper-Assistant) | Question answering over research papers with dense (FAISS) and keyword (BM25) retrieval, cross-encoder re-ranking and cited sources (Generative AI semester project, team) |
-| [SignSpeak](https://github.com/murtazakhan7/SignSpeak-Real-Time-Sign-Language-to-Speech) | Real-time sign language to speech with MediaPipe and EfficientNetB3 (36 signs), 97.8% validation accuracy |
+| [SignSpeak](https://github.com/murtazakhan7/SignSpeak-Real-Time-Sign-Language-to-Speech) | Real-time American Sign Language letters and digits to speech with MediaPipe and EfficientNetB3 (36 signs), 97.8% validation accuracy (2,515 images, 20% held out) |
 | [MPI + OpenMP ML pipeline](https://github.com/rafay-imran8/Machine-Learning-in-Parallel) | C++ pipeline that assigns models to separate MPI ranks with OpenMP threads within each (course project, team of 3) |
 | [Hybrid-Data-Engineering-Pipeline](https://github.com/murtazakhan7/Hybrid-Data-Engineering-Pipeline) | Kafka and Spark Structured Streaming data pipeline |
 | [CartIQ](https://github.com/murtazakhan7/CartIQ) | Full-stack e-commerce platform with Django REST and React |
